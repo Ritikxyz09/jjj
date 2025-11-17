@@ -8,8 +8,8 @@ from aiogram.filters import Command
 # -----------------------------
 #  YOUR BOT TOKEN + OWNER ID
 # -----------------------------
-TOKEN = "ENTER_YOUR_TOKEN"
-OWNER_ID = 123456789  # अपना Telegram user ID डाल देना
+TOKEN = "8209871017:AAFeSfWiNt9GxP-UxFhRPF7oLK1dKXXIp_k"
+OWNER_ID = 6437994839  # अपना Telegram user ID डाल देना
 
 bot = Bot(token=TOKEN)
 dp = Dispatcher()
