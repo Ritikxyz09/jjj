@@ -1,0 +1,7 @@
+/start
+/help
+/cmds
+/test
+/reload
+/kill
+/r
